@@ -1,0 +1,54 @@
+{
+  "voiceId": "60UU378MZ8YbeLyaF7TI",
+  "model": "eleven_multilingual_v2",
+  "videos": [
+    {
+      "id": "was-ist-ethik",
+      "segments": [
+        { "id": "s1", "text": "Ethik ist kein Bauchgefühl. Jeden Tag entscheiden wir, was wir tun sollen – und meistens antworten wir, ohne lange nachzudenken. Ethik beginnt dort, wo wir innehalten und fragen: Warum eigentlich?" },
+        { "id": "s2", "text": "Zuerst der Unterschied. Moral ist das, was Menschen tatsächlich für richtig halten: Man hilft, man lügt nicht, man hält Versprechen. Moral ist also gelebte Praxis – aber sie ist nicht automatisch gut begründet." },
+        { "id": "s3", "text": "Ethik prüft diese Moral. Werte sagen, was wertvoll ist. Normen sagen, was wir tun sollen. Und Ethik fragt, warum. Sie macht aus Meinungen prüfbare Urteile – und lässt sich dabei auch von Gegenargumenten stören." },
+        { "id": "s4", "text": "Sokrates hat genau das getan. Er lief durch Athen und fragte: Was meinst du damit? Warum gilt das? Würde es auch für dich gelten, wenn du an der Stelle des anderen wärst? Das ungeprüfte Leben, sagte er, ist nicht lebenswert." },
+        { "id": "s5", "text": "Ein Argument besteht aus Prämissen und einer Schlussfolgerung. Beispiel: Lügen zerstört Vertrauen. Vertrauen ist für Zusammenarbeit nötig. Also soll man nicht lügen. Gültig ist das Argument, wenn die Schlussfolgerung wirklich folgt." },
+        { "id": "s6", "text": "Der Unterschied zur Meinung: Eine Meinung kann ich einfach haben. Ein Argument muss ich verteidigen. Wer nur laut wird, hat noch nichts begründet. Wer Gegenbeispiele prüft, kommt der Wahrheit näher." },
+        { "id": "s7", "text": "Auf EthikLab warten zehn Themen, sechzig Fragen und sechs Dilemmata. Prüfe dein Leben – am besten sofort. Viel Erfolg!" }
+      ]
+    },
+    {
+      "id": "heinz-dilemma",
+      "segments": [
+        { "id": "s1", "text": "Das Heinz-Dilemma. Eine Frau ist schwer krank. Es gibt ein Medikament, das sie retten könnte. Doch der Apotheker verlangt einen Preis, den Heinz nicht bezahlen kann. In der Nacht könnte Heinz einbrechen und das Medikament stehlen." },
+        { "id": "s2", "text": "Die Lage ist klar: Ein Menschenleben ist akut bedroht. Eigentum steht auf der anderen Seite. Heinz hat keine realistische Möglichkeit, das Geld aufzutreiben. Und der Apotheker weigert sich, zu helfen." },
+        { "id": "s3", "text": "Soll Heinz stehlen? Ja, sagen die einen: Ein Leben ist mehr wert als eine Ware. Nein, sagen die anderen: Wer Diebstahl erlaubt, untergräbt die Regel, die alle schützt. Und manche sagen: Nur wenn wirklich alle anderen Wege ausgeschöpft sind." },
+        { "id": "s4", "text": "Vier ethische Perspektiven. Die Folgenethik fragt: Welche Handlung verhindert insgesamt mehr Leid? Die Pflichtethik fragt: Wäre Diebstahl als allgemeine Regel denkbar? Die Tugendethik fragt: Wie würde eine kluge, gerechte Person handeln? Und die Care-Ethik fragt: Wer trägt Verantwortung für wen?" },
+        { "id": "s5", "text": "Beachte: Die Frage ist nicht, ob Heinz ein guter Mensch ist. Die Frage ist, welches Prinzip in dieser Situation schwerer wiegt. Und jedes Prinzip hat einen Preis." },
+        { "id": "s6", "text": "Deshalb gibt es hier keine perfekte Lösung. Es gibt nur besser und schlechter begründete Antworten. Genau das ist Ethik: nicht das gute Gefühl, sondern die rechenschaftsfähige Begründung." },
+        { "id": "s7", "text": "Probiere das Heinz-Dilemma auf EthikLab aus. Entscheide dich, vergleiche die Perspektiven und begründe dein Urteil." }
+      ]
+    },
+    {
+      "id": "kategorischer-imperativ",
+      "segments": [
+        { "id": "s1", "text": "Handle so, dass die Maxime deines Willens jederzeit als Prinzip einer allgemeinen Gesetzgebung gelten könne. Das ist Kants kategorischer Imperativ – sperrig formuliert, aber radikal einfach." },
+        { "id": "s2", "text": "Kant beginnt beim guten Willen. Nicht die Folgen machen eine Handlung moralisch, sondern die Absicht, aus Pflicht zu handeln. Wer nur aus Angst vor Strafe ehrlich ist, handelt nicht moralisch – sondern klug." },
+        { "id": "s3", "text": "Der kategorische Imperativ hat zwei Seiten. Erstens: Verallgemeinere deine Regel. Würdest du wollen, dass alle so handeln? Zweitens: Behandle Menschen nie bloß als Mittel, sondern immer auch als Zweck." },
+        { "id": "s4", "text": "Ein Beispiel: Du willst lügen, um dir einen Vorteil zu verschaffen. Was wäre, wenn alle lügen würden? Dann würde niemand mehr Versprechen glauben. Die Lüge zerstört die Bedingung, unter der sie funktioniert." },
+        { "id": "s5", "text": "Ein zweites Beispiel: Du hilfst jemandem. Nicht weil es dir nützt, sondern weil du seine Not anerkennst. Kant würde sagen: Darin zeigt sich Achtung vor der Person – nicht nur Mitleid." },
+        { "id": "s6", "text": "Kants Ansatz ist stark: Er schützt die Würde jedes Menschen, unabhängig von Nutzen. Aber er kann starr wirken. Darf man lügen, um einen Menschen zu retten? Hier gerät die Pflichtethik in Bedrängnis." },
+        { "id": "s7", "text": "Teste Kant auf EthikLab: sechzig Fragen, Quellen und Dilemmata. Prüfe, ob du nach Prinzipien handeln würdest – oder doch nach Gefühl." }
+      ]
+    },
+    {
+      "id": "trolley",
+      "segments": [
+        { "id": "s1", "text": "Fünf Menschen stehen auf den Gleisen. Eine außer Kontrolle geratene Straßenbahn rast auf sie zu. Du stehst an einer Weiche. Du könntest sie umleiten – doch dann trifft die Bahn eine andere Person." },
+        { "id": "s2", "text": "Das ist das Trolley-Problem. Ein Gedankenexperiment, das nicht nach der perfekten Lösung fragt, sondern nach dem Prinzip, das hinter unserer Entscheidung steckt." },
+        { "id": "s3", "text": "Ziehst du die Weiche? Fünf Leben gegen eines – für den Utilitarismus ist die Antwort fast zwingend. Aber darfst du aktiv den Tod eines Menschen verursachen, um andere zu retten?" },
+        { "id": "s4", "text": "Variante: Du stehst auf einer Brücke. Neben dir ein Mensch, den du hinunterstoßen könntest, um die Bahn zu stoppen. Die meisten zögern jetzt. Warum? Die Zahlen sind gleich – aber das Handeln fühlt sich anders an." },
+        { "id": "s5", "text": "Hier wird die Unterscheidung zwischen Tun und Unterlassen wichtig. Und die Frage, ob der Tod des einen beabsichtigt oder nur in Kauf genommen wird. Die Lehre von der doppelten Wirkung versucht genau das zu klären." },
+        { "id": "s6", "text": "Das Trolley-Problem gibt keine Antwort. Es zeigt, dass unsere Intuitionen nicht immer zusammenpassen. Gute Ethik heißt deshalb nicht, ein Gefühl zu haben – sondern zu erklären, welches Prinzip man warum wählt." },
+        { "id": "s7", "text": "Spiele das Trolley-Problem auf EthikLab durch. Entscheide dich, lies die Perspektiven und finde heraus, welches Prinzip du vertrittst." }
+      ]
+    }
+  ]
+}
